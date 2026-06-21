@@ -1,0 +1,27 @@
+.questions-container{
+    max-width:1000px;
+    margin:auto;
+    padding:30px;
+    text-align:center;
+}
+
+.questions-container h1{
+    color:#2563eb;
+}
+
+.question-card{
+    background:white;
+    margin-top:20px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.question-card:hover{
+    transform:translateY(-5px);
+}
+
+.question-card h3{
+    color:#333;
+}

@@ -1,0 +1,80 @@
+.companies-container{
+    max-width:1000px;
+    margin:auto;
+    padding:30px;
+    text-align:center;
+}
+
+.companies-container h1{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.companies-container h3{
+    color:#555;
+}
+
+.form-section{
+    margin:25px 0;
+}
+
+.form-section input,
+.form-section select{
+    padding:12px;
+    width:220px;
+    margin:5px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+}
+
+.form-section input:focus,
+.form-section select:focus{
+    border-color:#2563eb;
+}
+
+.form-section button{
+    padding:12px 20px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.form-section button:hover{
+    background:#1d4ed8;
+}
+
+.company-card{
+    background:white;
+    margin-top:20px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.company-card:hover{
+    transform:translateY(-5px);
+}
+
+.company-card h3{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.delete-btn{
+    background:red;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.delete-btn:hover{
+    background:darkred;
+}
